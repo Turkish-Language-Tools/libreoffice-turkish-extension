@@ -49,9 +49,7 @@ Credits:
     Language Tools (2026).
 
 License:
-GNU Lesser General Public License v2.1 or later (LGPL-2.1+).
- 
-Note: Check provenance before upstreaming mixed-source thesaurus data; a Wiktionary-only profile (CC-BY-SA) is available via build_thesaurus.py.
+This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/ (relicensed with the permission of the author from LGPL 2.1+).
 
 
 4. Supplementary Turkish Lexicons (Zemberek-NLP)

@@ -51,7 +51,7 @@ Tırnak, kesme imi, üç nokta gibi dizgi ayrıntıları için de öneriler suna
 | Yazım sözlüğü | [hunspell-tr](https://github.com/tdd-ai/hunspell-tr) | MPL 2.0 |
 | Ek sözcük listeleri | [zemberek-nlp](https://github.com/ahmetaa/zemberek-nlp) | Apache 2.0 |
 | Heceleme | P. A. MacKay, H. Turgut Uyar, S. Ekin Kocabaş, Mojca Miklavec, Muratcan Şimşek | MPL 2.0 |
-| Eş anlamlılar | [mythes-tr](https://github.com/maidis/mythes-tr) (Anıl Özbek ve katkıcılar) | LGPL 2.1+ |
+| Eş anlamlılar | [mythes-tr](https://github.com/maidis/mythes-tr) (Anıl Özbek ve katkıcılar) | MPL 2.0 |
 | Dil bilgisi denetimi | Turkish Language Tools | MPL 2.0 |
 
 Ayrıntılar için `LICENSE_NOTICE.txt` dosyasına bakın.
