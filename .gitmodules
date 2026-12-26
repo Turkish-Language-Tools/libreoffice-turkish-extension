@@ -1,0 +1,12 @@
+[submodule "modules/turkish-spellcheck"]
+	path = modules/turkish-spellcheck
+	url = https://github.com/Turkish-Language-Tools/turkish-spellcheck.git
+[submodule "modules/turkish-hyphenator"]
+	path = modules/turkish-hyphenator
+	url = https://github.com/Turkish-Language-Tools/turkish-hyphenator.git
+[submodule "modules/turkish-thesaurus"]
+	path = modules/turkish-thesaurus
+	url = https://github.com/Turkish-Language-Tools/turkish-thesaurus.git
+[submodule "modules/turkish-grammar-checker"]
+	path = modules/turkish-grammar-checker
+	url = git@github.com:Turkish-Language-Tools/turkish-grammar-checker.git

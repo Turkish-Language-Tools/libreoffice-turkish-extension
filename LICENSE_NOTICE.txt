@@ -1,0 +1,79 @@
+LibreOffice Turkish Language Tools — Credits & Licenses
+========================================================
+
+1. Turkish Hyphenation Dictionary (hyph_tr_TR.dic)
+-------------------------------------------------
+Credits:
+  - Algorithm for pattern generation developed by P. A. MacKay for the
+    Ottoman Texts Project in 1987.
+  - Rules adapted for modern Turkish by H. Turgut Uyar <uyar at itu.edu.tr>.
+  - Initiative to improve Turkish patterns by S. Ekin Kocabas
+    <kocabas at stanford.edu>.
+  - Pattern generation script written by Mojca Miklavec
+    <mojca.miklavec.lists at gmail.com> in June 2008.
+  - Converted to Hunspell/libhyphen hyphenation patterns by Muratcan Simsek
+    <mail at muratcansimsek.com.tr> in 2015.
+  - TDK-alignment fixes and deterministic generator by LibreOffice Turkish
+    Language Tools (2026).
+
+License:
+This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/. Relicensed with the permission of the author, from GNU General Public License version 3 (23.12.2026).
+
+The original TeX patterns may also be obtained from CTAN under the LaTeX Project Public License (LPPL): http://mirrors.ctan.org/language/hyph-utf8/tex/generic/hyph-utf8/patterns/tex/hyph-tr.tex. A copy of the original material is also presented inside the repository.
+
+
+2. Turkish Spellcheck Dictionary (tr_TR.aff / tr_TR.dic)
+--------------------------------------------------------
+Credits:
+  - Base dictionary: hunspell-tr by Turkish Data Depository (tdd-ai):
+    https://github.com/tdd-ai/hunspell-tr
+    Contributors (alphabetically): Ali Safaya, Arda Göktoğan, Deniz Yuret,
+    Emirhan Kurtuluş, Taner Sezer.
+  - Enhancements (ICONV, KEY, MAP, BREAK, REP, KEEPCASE, NOSUGGEST,
+    FORBIDDENWORD, TDK circumflexes, TDK 2023+ updates, missing Turkish
+    provinces, acronyms, standalone apostrophe suffixes) by Turkish Language
+    Tools (2026).
+
+License:
+This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+3. Turkish Thesaurus (th_tr_TR_v2.dat / th_tr_TR_v2.idx)
+--------------------------------------------------------
+Credits:
+  - Base thesaurus: mythes-tr by Anıl Özbek <ozbekanil at gmail.com>
+    (https://github.com/maidis/mythes-tr), including relation datasets
+    from Kemik NLP Group (Yıldız Technical University) and community
+    contributors (Zeki Bildirici, Sezai Yeniay, Hakan Hamurcu).
+  - Structural repair, validation, and dual-profile builder by Turkish
+    Language Tools (2026).
+
+License:
+GNU Lesser General Public License v2.1 or later (LGPL-2.1+).
+ 
+Note: Check provenance before upstreaming mixed-source thesaurus data; a Wiktionary-only profile (CC-BY-SA) is available via build_thesaurus.py.
+
+
+4. Supplementary Turkish Lexicons (Zemberek-NLP)
+------------------------------------------------
+Credits:
+  - Ahmet A. Akın and contributors, zemberek-nlp
+    (https://github.com/ahmetaa/zemberek-nlp):
+    words-with-circumflex.txt, words-with-circumflex-obsolete.txt,
+    master-dictionary.dict (missing core Turkish words), proper.dict,
+    person-names.dict, locations-tr.dict, and non-tdk.dict audit reference.
+
+License:
+Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+
+
+5. Turkish Grammar & Style Checker (Lightproof / Python-UNO)
+------------------------------------------------------------
+Credits:
+  - Turkish Language Tools (2026).
+  - Covers TDK spelling/punctuation/pleonasm rules, translationese ('çeviri
+    kokan Türkçe' / 'güzel dil kullanımı'), and TDK Turkish equivalents for
+    common foreign/corporate expressions.
+
+License:
+This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/.

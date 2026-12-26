@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<description xmlns="http://openoffice.org/extensions/description/2006"
+             xmlns:d="http://openoffice.org/extensions/description/2006"
+             xmlns:xlink="http://www.w3.org/1999/xlink">
+    <version value="0.6.0" />
+    <identifier value="org.libreoffice.tr.languagetools" />
+    <display-name>
+        <name lang="en">Turkish Language Tools (Spellcheck, Hyphenation, Thesaurus &amp; Grammar)</name>
+        <name lang="tr">Türkçe Dil Araçları (Yazım, Heceleme, Eşanlamlılar ve Dil Bilgisi)</name>
+    </display-name>
+    <platform value="all" />
+    <dependencies>
+        <OpenOffice.org-minimal-version value="3.0" d:name="OpenOffice.org 3.0" />
+    </dependencies>
+    <registration>
+        <simple-license accept-by="admin" suppress-on-update="false">
+            <license-text xlink:href="LICENSE_NOTICE.txt" lang="en" />
+        </simple-license>
+    </registration>
+</description>
