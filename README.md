@@ -1,4 +1,4 @@
-# Türkçe Dil Araçları
+# LibreOffice için Türkçe Dil Araçları
 
 LibreOffice için yazım denetimi, heceleme, eş anlamlılar ve dil bilgisi denetimi: hepsi tek eklentide.
 
