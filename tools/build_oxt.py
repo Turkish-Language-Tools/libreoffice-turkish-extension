@@ -14,8 +14,20 @@ GRAMMAR_FILES = (
     "Lightproof.py",
     "Lightproof.components",
     "Linguistic.xcu",
+    "Jobs.xcu",
+    "OptionsDialog.xcu",
+    "dialog/options.xdl",
+    "pythonpath/tr_grammar_common.py",
+    "pythonpath/tr_grammar_deda.py",
+    "pythonpath/tr_grammar_ki.py",
+    "pythonpath/tr_grammar_lexicon.py",
+    "pythonpath/tr_grammar_nispet.py",
+    "pythonpath/tr_grammar_number.py",
+    "pythonpath/tr_grammar_roman.py",
     "pythonpath/tr_grammar_rules.py",
+    "pythonpath/tr_grammar_settings.py",
 )
+GRAMMAR_XML = ("Linguistic.xcu", "Jobs.xcu", "OptionsDialog.xcu", "Lightproof.components", "dialog/options.xdl")
 NOTICE_FILES = ("LICENSE_NOTICE.txt",)
 
 
@@ -25,10 +37,11 @@ def make_manifest(include_grammar):
         '                         manifest:full-path="dictionaries.xcu" />'
     ]
     if include_grammar:
-        entries.append(
-            '    <manifest:file-entry manifest:media-type="application/vnd.sun.star.configuration-data"\n'
-            '                         manifest:full-path="Linguistic.xcu" />'
-        )
+        for xcu in (name for name in GRAMMAR_XML if name.endswith(".xcu")):
+            entries.append(
+                '    <manifest:file-entry manifest:media-type="application/vnd.sun.star.configuration-data"\n'
+                f'                         manifest:full-path="{xcu}" />'
+            )
         entries.append(
             '    <manifest:file-entry manifest:media-type="application/vnd.sun.star.uno-components"\n'
             '                         manifest:full-path="Lightproof.components" />'
@@ -58,8 +71,8 @@ def build_oxt(meta_dir, spell_dir, hyph_dir, thes_dir, grammar_dir, output_path,
 
     ET.parse(meta_dir / "dictionaries.xcu")
     if include_grammar:
-        ET.parse(grammar_dir / "Linguistic.xcu")
-        ET.parse(grammar_dir / "Lightproof.components")
+        for name in GRAMMAR_XML:
+            ET.parse(grammar_dir / name)
 
     desc_text = (meta_dir / "description.xml").read_text(encoding="utf-8")
     desc_text, count = re.subn(
@@ -99,9 +112,9 @@ def main():
     parser.add_argument("--hyph-dir", type=Path, default=Path("modules/turkish-hyphenator"))
     parser.add_argument("--thes-dir", type=Path, default=Path("modules/turkish-thesaurus"))
     parser.add_argument("--grammar-dir", type=Path, default=Path("modules/turkish-grammar-checker"))
-    parser.add_argument("--version", default="0.7.0")
+    parser.add_argument("--version", default="0.8.0")
     parser.add_argument("--hyph-only", action="store_true")
-    parser.add_argument("--output", type=Path, default=Path("dist/tr-TR-language-tools-0.7.0.oxt"))
+    parser.add_argument("--output", type=Path, default=Path("dist/tr-TR-language-tools-0.8.0.oxt"))
     args = parser.parse_args()
     build_oxt(
         args.meta_dir,

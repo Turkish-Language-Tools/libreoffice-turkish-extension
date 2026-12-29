@@ -39,6 +39,8 @@ Tırnak, kesme imi, üç nokta gibi dizgi ayrıntıları için de öneriler suna
 ## Kullanım
 - Metninizin dilinin **Türkçe** olduğundan emin olun (**Araçlar → Dil**).
 - Yazım ve dil bilgisi denetimi için **F7**’ye basın.
+- Bir uyarıyı susturmak için mavi çizgili sözcüğe sağ tıklayıp **Bu sözcükte bu kuralı yok say** ya da **Bu kuralı kapat** seçeneğini kullanın.
+- Kural gruplarını, katı kipi ve kapattığınız kuralları LibreOffice seçeneklerindeki **Türkçe dil bilgisi denetimi** sayfasından yönetin.
 - Eş anlamlılar için sözcüğün üzerindeyken **Ctrl+F7**’ye basın.
 - Heceleme için paragraf ayarlarındaki **Metin Akışı** sekmesinden otomatik hecelemeyi açın.
 

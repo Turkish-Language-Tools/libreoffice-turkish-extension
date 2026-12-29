@@ -1,5 +1,5 @@
 PYTHON ?= $(shell command -v python3 >/dev/null 2>&1 && python3 -c "print('ok')" >/dev/null 2>&1 && echo python3 || echo /Library/Developer/CommandLineTools/usr/bin/python3)
-VERSION ?= 0.7.0
+VERSION ?= 0.8.0
 
 SPELL_DIR ?= modules/turkish-spellcheck
 HYPH_DIR ?= modules/turkish-hyphenator
