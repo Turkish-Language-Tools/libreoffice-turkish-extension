@@ -65,7 +65,21 @@ License:
 Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
 
 
-5. Turkish Grammar & Style Checker (Lightproof / Python-UNO)
+5. Turkish Given Names Dictionary (data/tr_names.tsv)
+-----------------------------------------------------
+Credits:
+  - English Wiktionary (Category:Turkish given names & wiki-linked entries of
+    Appendix:Turkish given names): https://en.wiktionary.org/
+  - Turkish Wiktionary (Kategori:Türkçe erkek adları & Kategori:Türkçe kız
+    adları): https://tr.wiktionary.org/
+  - Curated archaic, modern, contemporary, and Öz Türkçe supplements by
+    Turkish Language Tools (2026).
+
+License:
+Wiktionary-derived entries are subject to Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/.
+
+
+6. Turkish Grammar & Style Checker (Lightproof / Python-UNO)
 ------------------------------------------------------------
 Credits:
   - Turkish Language Tools (2026).

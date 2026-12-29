@@ -79,7 +79,7 @@ git clone --recurse-submodules https://github.com/Turkish-Language-Tools/libreof
 ```sh
 make build   # Build hyphenation, spellcheck, and thesaurus submodules
 make test    # Run all component test suites plus cross-submodule TDK sync check
-make oxt     # Build and validate dist/tr-TR-language-tools-0.6.2.oxt
+make oxt     # Build and validate dist/tr-TR-language-tools-0.7.0.oxt
 ```
 
 ```sh
