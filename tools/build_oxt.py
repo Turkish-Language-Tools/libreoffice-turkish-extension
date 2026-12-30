@@ -112,9 +112,9 @@ def main():
     parser.add_argument("--hyph-dir", type=Path, default=Path("modules/turkish-hyphenator"))
     parser.add_argument("--thes-dir", type=Path, default=Path("modules/turkish-thesaurus"))
     parser.add_argument("--grammar-dir", type=Path, default=Path("modules/turkish-grammar-checker"))
-    parser.add_argument("--version", default="0.8.0")
+    parser.add_argument("--version", default="0.8.2")
     parser.add_argument("--hyph-only", action="store_true")
-    parser.add_argument("--output", type=Path, default=Path("dist/tr-TR-language-tools-0.8.0.oxt"))
+    parser.add_argument("--output", type=Path, default=Path("dist/tr-TR-language-tools-0.8.2.oxt"))
     args = parser.parse_args()
     build_oxt(
         args.meta_dir,
