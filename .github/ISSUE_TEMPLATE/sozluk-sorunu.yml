@@ -1,0 +1,39 @@
+name: Yazım, heceleme veya eş anlamlı sorunu
+description: Kırmızı çizgi, satır sonu bölme veya eş anlamlılarla ilgili sorunlar.
+title: "Sözlük: "
+body:
+  - type: markdown
+    attributes:
+      value: Bildirimler herkese açıktır. Lütfen kişisel veya gizli bilgi yazmayın.
+  - type: dropdown
+    id: bilesen
+    attributes:
+      label: Hangisi?
+      options:
+        - Yazım denetimi
+        - Heceleme
+        - Eş anlamlılar
+    validations:
+      required: true
+  - type: input
+    id: sozcuk
+    attributes:
+      label: Sözcük
+    validations:
+      required: true
+  - type: textarea
+    id: beklenen
+    attributes:
+      label: Ne oluyor, ne olmalıydı?
+    validations:
+      required: true
+  - type: input
+    id: surum
+    attributes:
+      label: Eklenti sürümü
+      placeholder: 0.8.2
+  - type: input
+    id: libreoffice
+    attributes:
+      label: LibreOffice sürümü
+      placeholder: 26.8.3

@@ -25,6 +25,7 @@ LibreOffice için yazım denetimi, heceleme, eş anlamlılar ve dil bilgisi dene
 | Gereksiz sözcük | geri iade | iade |
 | Çeviri kokan anlatım | arıyor olacağım | arayacağım |
 | Yabancı sözcükler | feedback | geri bildirim |
+| İngilizce yer adı | Warsaw’a gittim | Varşova’ya gittim |
 | Yinelenen sözcük | test test | test |
 | Noktalama | % 20 | %20 |
 
@@ -45,6 +46,12 @@ Tırnak, kesme imi, üç nokta gibi dizgi ayrıntıları için de öneriler suna
 - Heceleme için paragraf ayarlarındaki **Metin Akışı** sekmesinden otomatik hecelemeyi açın.
 
 > Linux’ta dil bilgisi denetimi çalışmazsa LibreOffice’in Python desteğinin (ör. `libreoffice-script-provider-python`) kurulu olduğunu kontrol edin.
+
+## Sorun bildirme
+- **Yanlış dil bilgisi uyarısı:** mavi çizgili sözcüğe sağ tıklayıp **Bu uyarı yanlış mı? Bildir…** seçeneğini kullanın. Form tarayıcıda açılır; yalnızca işaretlenen sözcükler, öneri, kural adı ve sürüm bilgileri doldurulur. Siz göndermeden bildirim oluşturulmaz.
+- **Diğer sorunlar:** [bildirim sayfasından](https://github.com/Turkish-Language-Tools/libreoffice-turkish-extension/issues/new/choose) uygun formu seçin.
+
+Bildirim için GitHub hesabı gerekir. Bildirimler herkese açıktır; kişisel bilgi yazmayın.
 
 ## Teşekkürler ve lisanslar
 

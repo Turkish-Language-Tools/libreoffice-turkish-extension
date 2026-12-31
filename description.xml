@@ -8,6 +8,10 @@
         <name lang="en">Turkish Language Tools (Spellcheck, Hyphenation, Thesaurus &amp; Grammar)</name>
         <name lang="tr">Türkçe Dil Araçları (Yazım, Heceleme, Eşanlamlılar ve Dil Bilgisi)</name>
     </display-name>
+    <publisher>
+        <name xlink:href="https://github.com/Turkish-Language-Tools/libreoffice-turkish-extension" lang="en">Turkish Language Tools</name>
+        <name xlink:href="https://github.com/Turkish-Language-Tools/libreoffice-turkish-extension" lang="tr">Türkçe Dil Araçları</name>
+    </publisher>
     <platform value="all" />
     <dependencies>
         <OpenOffice.org-minimal-version value="3.0" d:name="OpenOffice.org 3.0" />

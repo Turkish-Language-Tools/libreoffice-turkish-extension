@@ -1,0 +1,37 @@
+name: Yanlış uyarı
+description: Dil bilgisi denetimi doğru bir yazımı işaretliyor.
+title: "Yanlış uyarı: "
+body:
+  - type: markdown
+    attributes:
+      value: Bildirimler herkese açıktır. Lütfen kişisel veya gizli bilgi yazmayın.
+  - type: input
+    id: isaretlenen
+    attributes:
+      label: İşaretlenen sözcükler
+    validations:
+      required: true
+  - type: input
+    id: oneri
+    attributes:
+      label: Eklentinin önerisi
+  - type: textarea
+    id: aciklama
+    attributes:
+      label: Neden yanlış?
+      description: Mümkünse benzer bir örnek cümle yazın.
+  - type: input
+    id: kural
+    attributes:
+      label: Kural adı
+      description: Sağ tık menüsünden bildirirseniz kendiliğinden dolar.
+  - type: input
+    id: surum
+    attributes:
+      label: Eklenti sürümü
+      placeholder: 0.8.2
+  - type: input
+    id: libreoffice
+    attributes:
+      label: LibreOffice sürümü
+      placeholder: 26.8.3

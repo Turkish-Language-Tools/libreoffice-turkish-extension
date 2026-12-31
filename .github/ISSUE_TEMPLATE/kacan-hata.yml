@@ -1,0 +1,34 @@
+name: Kaçan hata
+description: Dil bilgisi denetimi bir yanlışı görmüyor.
+title: "Kaçan hata: "
+body:
+  - type: markdown
+    attributes:
+      value: Bildirimler herkese açıktır. Lütfen kişisel veya gizli bilgi yazmayın.
+  - type: textarea
+    id: cumle
+    attributes:
+      label: Yanlış cümle
+    validations:
+      required: true
+  - type: textarea
+    id: dogrusu
+    attributes:
+      label: Doğrusu
+    validations:
+      required: true
+  - type: input
+    id: kaynak
+    attributes:
+      label: Kaynak
+      description: Varsa TDK bağlantısı veya başka bir kaynak.
+  - type: input
+    id: surum
+    attributes:
+      label: Eklenti sürümü
+      placeholder: 0.8.2
+  - type: input
+    id: libreoffice
+    attributes:
+      label: LibreOffice sürümü
+      placeholder: 26.8.3
